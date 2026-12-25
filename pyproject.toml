@@ -1,0 +1,17 @@
+[build-system]
+requires = ["setuptools>=68"]
+build-backend = "setuptools.build_meta"
+
+[project]
+name = "flashquant-bench"
+version = "0.1.0"
+description = "Pure-PyTorch per-channel INT8/INT4/INT2 weight quantization benchmark measuring size, compression ratio, perplexity retention, and latency."
+requires-python = ">=3.10"
+dependencies = ["torch>=2.4.0"]
+
+[project.optional-dependencies]
+dev = ["pytest>=8.0.0"]
+
+[tool.pytest.ini_options]
+pythonpath = ["."]
+testpaths = ["tests"]
